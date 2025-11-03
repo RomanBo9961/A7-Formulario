@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <form class="accessible-form">
+      <h2>Recharge</h2>
+
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" placeholder="What should we call you?">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" value="john117@doe.com" aria-invalid="true">
+      <span class="error">Email is already taken</span>
+
+      <label for="password">Enter Password</label>
+      <div class="password-field">
+        <input type="password" id="password" placeholder="xxxxxxxxx">
+        <button type="button" class="eye-btn" aria-label="Show password">👁</button>
+      </div>
+
+      <label for="confirm">Confirm Password</label>
+      <div class="password-field">
+        <input type="password" id="confirm" placeholder="xxxxxxxxx">
+        <button type="button" class="eye-btn" aria-label="Show password">👁</button>
+      </div>
+
+      <button type="submit" class="update-btn">Update Profile</button>
+    </form>
+
+    <aside class="progress-section">
+      <div class="progress-circle">65%</div>
+      <h3>Profile Completeness</h3>
+      <ul class="checklist">
+        <li><s>Crear Cuenta</s></li>
+        <li><s>Actualizar Progreso</s></li>
+        <li><s>Perfil Definido</s></li>
+        <li>Completar Proyecto Piloto</li>
+        <li>Invitar Compañeros</li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>
